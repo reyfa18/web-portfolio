@@ -1,0 +1,1178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio Rayhan Fadhilah, Junior Data Analyst. Explore projects in SQL, Python, Tableau, data cleaning, and data quality assurance." />
+  <meta name="theme-color" content="#F8FAFC" />
+  <title>Rayhan Fadhilah — Junior Data Analyst Portfolio</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230038FF'/%3E%3Ctext x='32' y='42' font-size='26' font-weight='700' text-anchor='middle' fill='white' font-family='sans-serif'%3ERF%3C/text%3E%3C/svg%3E" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Rayhan Fadhilah — Junior Data Analyst" />
+  <meta property="og:description" content="Portfolio proyek SQL, Python, Tableau, data cleaning, dan data quality assurance." />
+  <meta property="og:image" content="assets/images/rayhan-profile.jpg" />
+  <meta name="twitter:card" content="summary" />
+  <!-- Google Fonts: Plus Jakarta Sans, Space Mono & Caveat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body id="top">
+
+  <!-- CUSTOM FLOATING CURSOR PILL (FOLLOWS MOUSE ON PROJECT CARDS) -->
+  <div id="cursorPill" class="cursor-pill mono" aria-hidden="true">
+    <span data-i18n="cursor.viewCase">VIEW CASE</span>
+    <span style="color:#38BDF8;">↗</span>
+  </div>
+
+  <!-- FLOATING PILL NAVIGATION -->
+  <div class="nav-wrapper">
+    <nav class="top-nav" aria-label="Primary Navigation">
+      <a href="#top" class="brand-link rollup-trigger">
+        <span class="rollup">
+          <span>Rayhan <span style="color:#0038FF;">Fadhilah</span></span>
+          <span>Rayhan <span style="color:#38BDF8;">Fadhilah</span></span>
+        </span>
+      </a>
+
+      <div class="clock-pill mono" aria-label="Local time in Bekasi / Jakarta">
+        <span class="status-dot"></span>
+        <span style="color:#64748B;">BEKASI / JKT</span>
+        <span id="liveClock" style="font-weight:700;">--:--:-- WIB</span>
+      </div>
+
+      <div id="navActions" class="nav-actions">
+        <a href="#about" class="nav-pill rollup-trigger" onclick="closeMobileMenu()">
+          <span class="rollup"><span data-i18n="nav.about">About</span><span data-i18n="nav.about">About</span></span>
+        </a>
+        <a href="#skills" class="nav-pill rollup-trigger" onclick="closeMobileMenu()">
+          <span class="rollup"><span data-i18n="nav.skills">Skills</span><span data-i18n="nav.skills">Skills</span></span>
+        </a>
+        <a href="#experience" class="nav-pill rollup-trigger" onclick="closeMobileMenu()">
+          <span class="rollup"><span data-i18n="nav.experience">Experience</span><span data-i18n="nav.experience">Experience</span></span>
+        </a>
+        <a href="#projects" class="nav-pill rollup-trigger" onclick="closeMobileMenu()">
+          <span class="rollup"><span data-i18n="nav.projects">Projects</span><span data-i18n="nav.projects">Projects</span></span>
+        </a>
+        <button type="button" class="nav-pill nav-pill-cv" onclick="closeMobileMenu(); openCvModal();" data-i18n="nav.cv">Lihat / Cetak CV</button>
+        <a href="#contact" class="nav-pill nav-pill-cta" onclick="closeMobileMenu()">
+          <span data-i18n="nav.contact">Contact</span>
+          <span class="sky-dot"></span>
+        </a>
+        <div class="nav-mobile-clock mono">
+          <span class="status-dot"></span>
+          <span>BEKASI / JKT •</span>
+          <span id="liveClockMobile" style="font-weight:700;color:#111212;">--:--:-- WIB</span>
+        </div>
+      </div>
+
+      <div class="nav-right-controls">
+        <div class="lang-switch mono" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="id" onclick="setLanguage('id')" aria-pressed="true">ID</button>
+          <button type="button" class="lang-btn" data-lang="en" onclick="setLanguage('en')" aria-pressed="false">EN</button>
+        </div>
+
+        <button
+          type="button"
+          id="navMenuToggle"
+          class="nav-menu-toggle"
+          aria-expanded="false"
+          aria-controls="navActions"
+          aria-label="Toggle navigation menu"
+          onclick="toggleMobileMenu()"
+        >☰</button>
+      </div>
+    </nav>
+  </div>
+
+  <main id="hero" class="container">
+    <!-- ========================================================================
+         1. HERO & VALUE PROPOSITION
+         ======================================================================== -->
+    <section class="hero">
+      <div class="hero-top-row">
+        <div class="badge-chip mono">
+          <span class="sky-dot"></span>
+          <span data-i18n="hero.badge">JUNIOR DATA ANALYST • PYTHON • SQL • TABLEAU • DATA QA</span>
+        </div>
+
+        <div class="callout-note handwritten">
+          <span data-i18n="hero.callout">dari 43K+ data gambar menuju insight yang lebih baik! ↘</span>
+        </div>
+      </div>
+
+      <div class="hero-main-grid">
+        <div class="hero-left-col">
+          <h1 class="hero-title" data-i18n-html="hero.title">
+            Turning raw<br />
+            <span class="highlight-block">data</span> into<br />
+            clear insight<span style="color:#0038FF;">.</span>
+          </h1>
+
+          <!-- 4 Metric Pills -->
+          <div class="sticker-row mono">
+            <span class="sticker sticker-sky sticker-tilt-1" data-i18n="hero.pill1">✦ 1.500+ BBOX / HARI</span>
+            <span class="sticker sticker-royal sticker-tilt-2" data-i18n="hero.pill2">● 43K+ GAMBAR QA</span>
+            <span class="sticker sticker-dark sticker-tilt-3" data-i18n="hero.pill3">★ IPK 3,85 / 4,00</span>
+            <span class="sticker sticker-light sticker-tilt-4" data-i18n-html="hero.pill4"><span style="color:#F59E0B;">⚡</span> 200+ VERIFIKASI / HARI</span>
+          </div>
+
+          <p class="hero-summary" data-i18n-html="hero.summary">
+            Saya <span class="underline-sky">Rayhan Fadhilah</span> — lulusan S1 Sistem Informasi <strong>Universitas Bina Sarana Informatika (IPK 3,85 / 4,00)</strong> asal <strong>Kab. Bekasi, Indonesia</strong>. Memiliki pengalaman menjaga kualitas data dalam volume besar (<strong>1.500+ bounding box/hari</strong> pada anotasi 2D dan <strong>43.000+ gambar</strong> yang diklasifikasikan serta distandardisasi), pengalaman tersebut saya bawa langsung ke tahap <strong>data cleaning, validasi data, SQL querying, Python EDA,</strong> dan <strong>visualisasi Tableau</strong> untuk menghasilkan insight keputusan yang akurat.
+          </p>
+
+          <div class="hero-availability mono">
+            <span class="availability-pill">
+              <span class="status-dot"></span>
+              <span data-i18n="hero.available">SIAP BEKERJA • FULL-TIME / MAGANG</span>
+            </span>
+            <span class="role-pill" data-i18n="hero.targetRole">Target: Junior Data Analyst • BI Analyst</span>
+            <span class="role-pill" data-i18n="hero.location">Bekasi / Jabodetabek / Remote</span>
+          </div>
+        </div>
+
+        <div class="hero-right-panel">
+          <figure class="hero-profile-photo">
+            <img src="assets/images/rayhan-profile.jpg" alt="Foto profil Rayhan Fadhilah" />
+            <figcaption class="mono">RAYHAN FADHILAH <span>•</span> DATA ANALYST</figcaption>
+          </figure>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-dark">
+              <span data-i18n="hero.ctaProjects">Lihat 4 Proyek</span>
+              <span>↓</span>
+            </a>
+            <button type="button" class="btn btn-sky" onclick="openCvModal()">
+              <span data-i18n="hero.ctaCv">Lihat / Cetak CV</span>
+              <span>↗</span>
+            </button>
+            <button type="button" class="btn btn-surface" onclick="copyEmail()">
+              <span class="status-dot"></span>
+              <span data-i18n="hero.ctaCopyEmail">Salin Email</span>
+            </button>
+          </div>
+
+          <div class="social-links-row mono">
+            <a href="https://github.com/reyfa18" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <span>GitHub @reyfa18</span>
+              <span>↗</span>
+            </a>
+            <a href="https://www.linkedin.com/in/rayhanfadhilah/" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <span>LinkedIn</span>
+              <span>↗</span>
+            </a>
+            <a href="assets/docs/CV_Rayhan_Fadhilah_Data_Analyst.pdf" download class="social-chip">
+              <span data-i18n="hero.downloadPdf">Unduh CV (PDF)</span>
+              <span>↓</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NUDGE HORIZONTAL TICK MEASUREMENT RULER -->
+    <div class="ruler-wrap mono">
+      <div class="ruler-labels">
+        <span>00 CM // KAB. BEKASI, ID</span>
+        <span>DATA QUALITY &amp; ANALYTICAL RIGOR // 1:1</span>
+        <span data-i18n="ruler.gpa">100 CM // IPK 3.85</span>
+      </div>
+      <div class="nudge-ruler" aria-hidden="true"></div>
+    </div>
+  </main>
+
+  <!-- CONTINUOUS LEFT-TO-RIGHT MARQUEE STRIP (NO HOVER PAUSE) -->
+  <div class="marquee-bar" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-group">
+        <span>DATA CLEANING &amp; ANOMALY DETECTION</span>
+        <span class="m-tag mono" style="background:#38BDF8;color:#111212;">PYTHON</span>
+        <span>EXPLORATORY DATA ANALYSIS (EDA)</span>
+        <span class="m-tag mono" style="background:#0038FF;color:#FFFFFF;">TABLEAU</span>
+        <span>E-COMMERCE TRANSACTION QUERYING</span>
+        <span class="m-tag mono" style="background:#111212;color:#FFFFFF;">SQL / MYSQL</span>
+        <span>DATA QUALITY ASSURANCE (43K+ QA)</span>
+        <span class="m-tag mono" style="background:#38BDF8;color:#111212;">EXCEL &amp; SHEETS</span>
+      </div>
+      <div class="marquee-group">
+        <span>DATA CLEANING &amp; ANOMALY DETECTION</span>
+        <span class="m-tag mono" style="background:#38BDF8;color:#111212;">PYTHON</span>
+        <span>EXPLORATORY DATA ANALYSIS (EDA)</span>
+        <span class="m-tag mono" style="background:#0038FF;color:#FFFFFF;">TABLEAU</span>
+        <span>E-COMMERCE TRANSACTION QUERYING</span>
+        <span class="m-tag mono" style="background:#111212;color:#FFFFFF;">SQL / MYSQL</span>
+        <span>DATA QUALITY ASSURANCE (43K+ QA)</span>
+        <span class="m-tag mono" style="background:#38BDF8;color:#111212;">EXCEL &amp; SHEETS</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- ========================================================================
+         2. ABOUT SECTION (#about)
+         ======================================================================== -->
+    <section id="about" class="section">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker mono" data-i18n="about.kicker">PROFIL, PENDIDIKAN &amp; ORGANISASI</span>
+          <h2 class="section-title"><span data-i18n="about.title">About</span><span style="color:#38BDF8;">.</span></h2>
+        </div>
+        <span class="handwritten" style="color:#0038FF;font-size:22px;font-weight:700;" data-i18n="about.note">
+          data quality first, insight second! ↘
+        </span>
+      </div>
+
+      <div class="about-split-grid">
+        <div class="profile-box">
+          <div class="id-card">
+            <div style="margin-bottom:14px;">
+              <div style="font-weight:900;font-size:17px;">RAYHAN FADHILAH</div>
+              <div class="mono" style="font-size:11.5px;color:#38BDF8;margin-top:2px;">Junior Data Analyst</div>
+            </div>
+
+            <div class="id-row mono">
+              <span style="opacity:0.65;" data-i18n="about.id.domicileLabel">DOMISILI</span>
+              <span>Kab. Bekasi, Indonesia</span>
+            </div>
+            <div class="id-row mono">
+              <span style="opacity:0.65;" data-i18n="about.id.phoneLabel">TELEPON / WA</span>
+              <span>(+62) 898 7944 081</span>
+            </div>
+            <div class="id-row mono">
+              <span style="opacity:0.65;">EMAIL</span>
+              <span>rayhanfadhilah01@gmail.com</span>
+            </div>
+            <div class="id-row mono">
+              <span style="opacity:0.65;">GITHUB</span>
+              <a href="https://github.com/reyfa18" target="_blank" rel="noopener noreferrer" style="color:#38BDF8;text-decoration:underline;">github.com/reyfa18 ↗</a>
+            </div>
+            <div class="id-row mono">
+              <span style="opacity:0.65;">LINKEDIN</span>
+              <a href="https://www.linkedin.com/in/rayhanfadhilah/" target="_blank" rel="noopener noreferrer" style="color:#38BDF8;text-decoration:underline;">in/rayhanfadhilah ↗</a>
+            </div>
+            <div class="id-row mono">
+              <span style="opacity:0.65;" data-i18n="about.id.langLabel">BAHASA</span>
+              <span data-i18n="about.id.langVal">Indonesia (Aktif) • Inggris (Dasar)</span>
+            </div>
+          </div>
+
+          <div class="info-subcard">
+            <div class="mono" style="font-size:11px;font-weight:700;color:#0038FF;" data-i18n="about.edu.kicker">PENDIDIKAN (2021 – 2025)</div>
+            <div style="font-weight:800;font-size:15.5px;margin-top:4px;">Universitas Bina Sarana Informatika</div>
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-top:6px;font-size:13px;gap:8px;flex-wrap:wrap;">
+              <span style="color:#64748B;" data-i18n="about.edu.degree">S1 Sistem Informasi</span>
+              <span class="mono" style="background:rgba(56,189,248,0.3);padding:2px 10px;border-radius:9999px;font-weight:700;" data-i18n="about.edu.gpa">IPK: 3,85 / 4,00</span>
+            </div>
+          </div>
+
+          <div class="info-subcard">
+            <div class="mono" style="font-size:11px;font-weight:700;color:#0038FF;margin-bottom:6px;" data-i18n="about.lang.kicker">KEMAMPUAN BAHASA</div>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;font-size:12.5px;font-weight:700;">
+              <span style="background:#F8FAFC;border:1px solid rgba(17,18,18,0.12);padding:4px 12px;border-radius:9999px;" data-i18n="about.lang.id">Bahasa Indonesia (Aktif)</span>
+              <span style="background:#F8FAFC;border:1px solid rgba(17,18,18,0.12);padding:4px 12px;border-radius:9999px;" data-i18n="about.lang.en">Bahasa Inggris (Dasar)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-narrative-card">
+          <div>
+            <div class="mono" style="font-size:11px;font-weight:700;color:#0038FF;margin-bottom:6px;" data-i18n="about.narrative.kicker">LATAR BELAKANG &amp; PENDEKATAN ANALISIS</div>
+            <p style="font-size:15px;color:#26292E;line-height:1.68;" data-i18n-html="about.narrative.p1">
+              Sebagai lulusan <strong>S1 Sistem Informasi Universitas Bina Sarana Informatika (IPK 3,85/4,00)</strong>, saya memfokuskan karier pada <strong>analisis data berbasis kualitas dan ketelitian</strong>.
+            </p>
+            <p style="font-size:14.5px;color:#26292E;line-height:1.68;margin-top:10px;" data-i18n-html="about.narrative.p2">
+              Pengalaman langsung menangani anotasi dan pemeriksaan kualitas <strong>1.500+ bounding box per hari</strong> untuk AI autonomous driving di PT Dalligent Solusi Indonesia serta mengklasifikasikan dan menstandarkan <strong>43.000+ data gambar</strong> di Govokasi melatih kepekaan saya terhadap anomali, inkonsistensi label, dan kebersihan data. Prinsip ketelitian inilah yang selalu saya terapkan saat melakukan <em>data cleaning</em>, <em>SQL querying</em>, eksplorasi statistik dengan <em>Python</em>, hingga menyusun visualisasi <em>Tableau</em> yang mudah dipahami pemangku kepentingan.
+            </p>
+          </div>
+
+          <div class="about-highlight-strip mono">
+            <div class="about-stat-box">
+              <div style="font-size:10px;color:#64748B;" data-i18n="about.stat1.k">AKADEMIK</div>
+              <div style="font-size:16px;font-weight:700;color:#0038FF;margin-top:2px;" data-i18n="about.stat1.v">IPK 3,85 / 4,00</div>
+              <div style="font-size:11px;color:#26292E;margin-top:2px;" data-i18n="about.stat1.sub">S1 Sistem Informasi</div>
+            </div>
+            <div class="about-stat-box">
+              <div style="font-size:10px;color:#64748B;" data-i18n="about.stat2.k">SKALA DATA QA</div>
+              <div style="font-size:16px;font-weight:700;color:#111212;margin-top:2px;" data-i18n="about.stat2.v">43.000+ Dataset</div>
+              <div style="font-size:11px;color:#26292E;margin-top:2px;" data-i18n="about.stat2.sub">Tervalidasi &amp; Standar</div>
+            </div>
+            <div class="about-stat-box">
+              <div style="font-size:10px;color:#64748B;" data-i18n="about.stat3.k">FOKUS KARIER</div>
+              <div style="font-size:16px;font-weight:700;color:#0038FF;margin-top:2px;">Data Analyst</div>
+              <div style="font-size:11px;color:#26292E;margin-top:2px;">EDA • SQL • BI Dashboard</div>
+            </div>
+          </div>
+
+          <div style="padding-top:6px;border-top:1px solid rgba(17,18,18,0.1);">
+            <div class="mono" style="font-size:11px;font-weight:700;color:#0038FF;margin-bottom:10px;" data-i18n="about.org.kicker">PENGALAMAN ORGANISASI &amp; INTEGRITAS LAPANGAN</div>
+            <div class="org-grid">
+              <div class="info-subcard">
+                <div class="mono" style="font-size:10.5px;color:#64748B;" data-i18n="about.org1.date">NOVEMBER 2024</div>
+                <div style="font-weight:800;font-size:14px;margin-top:2px;" data-i18n="about.org1.role">Bawaslu — Pengawas TPS (PTPS)</div>
+                <p style="font-size:12.5px;color:#64748B;margin-top:6px;" data-i18n="about.org1.desc">
+                  Mengawasi proses pemungutan dan penghitungan suara sesuai prosedur serta menyampaikan laporan pengawasan tepat waktu.
+                </p>
+              </div>
+              <div class="info-subcard">
+                <div class="mono" style="font-size:10.5px;color:#64748B;" data-i18n="about.org2.date">AGUSTUS 2024 – SEP 2026</div>
+                <div style="font-weight:800;font-size:14px;margin-top:2px;" data-i18n="about.org2.role">Karang Taruna RW — Pengurus</div>
+                <p style="font-size:12.5px;color:#64748B;margin-top:6px;" data-i18n="about.org2.desc">
+                  Berkolaborasi dalam penyelenggaraan kegiatan masyarakat, termasuk koordinasi perlengkapan, peserta, dan rangkaian acara.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NUDGE HORIZONTAL TICK MEASUREMENT RULER -->
+    <div class="ruler-wrap mono">
+      <div class="ruler-labels">
+        <span>SKILLS &amp; CERTIFICATIONS // DATA ANALYST STACK</span>
+        <span>PYTHON • SQL • TABLEAU • EXCEL</span>
+      </div>
+      <div class="nudge-ruler" aria-hidden="true"></div>
+    </div>
+
+    <!-- ========================================================================
+         3. SKILLS & CERTIFICATIONS SECTION (#skills)
+         ======================================================================== -->
+    <section id="skills" class="section">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker mono" data-i18n="skills.kicker">SKILLS MATRIX, TOOLS &amp; SERTIFIKASI</span>
+          <h2 class="section-title"><span data-i18n="skills.title">Skills &amp; Credentials</span><span style="color:#38BDF8;">.</span></h2>
+        </div>
+        <span class="handwritten" style="color:#0038FF;font-size:22px;font-weight:700;" data-i18n="skills.note">
+          fokus 100% di Data Analytics!
+        </span>
+      </div>
+
+      <div class="skills-three-col">
+        <div class="skill-group">
+          <div>
+            <div class="mono" style="font-size:11.5px;font-weight:700;color:#0038FF;" data-i18n="skills.g1.k">01 // ANALISIS DATA &amp; QA</div>
+            <h3 style="font-size:18px;font-weight:800;margin-top:4px;letter-spacing:-0.02em;">Data Wrangling &amp; Insight</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">Data Cleaning</span>
+              <span class="skill-pill">Data Validation</span>
+              <span class="skill-pill">Data Classification</span>
+              <span class="skill-pill">Data Quality Assurance (QA)</span>
+              <span class="skill-pill">Exploratory Data Analysis (EDA)</span>
+              <span class="skill-pill">Data Visualization</span>
+            </div>
+          </div>
+          <div class="skill-app-note" data-i18n-html="skills.g1.note">
+            <strong>Penerapan:</strong> Mengklasifikasikan dan menstandarkan 43K+ data gambar serta menjaga kualitas anotasi 2D/3D dalam proses produksi.
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div>
+            <div class="mono" style="font-size:11.5px;font-weight:700;color:#0038FF;" data-i18n="skills.g2.k">02 // PEMROGRAMAN, QUERY &amp; BI</div>
+            <h3 style="font-size:18px;font-weight:800;margin-top:4px;letter-spacing:-0.02em;">Core Analytics Stack</h3>
+            <div class="skill-pills">
+              <span class="skill-pill skill-pill-dark">Python (pandas, matplotlib, seaborn)</span>
+              <span class="skill-pill skill-pill-royal">SQL / MySQL</span>
+              <span class="skill-pill skill-pill-sky">Tableau</span>
+              <span class="skill-pill">Microsoft Excel</span>
+              <span class="skill-pill">Google Sheets</span>
+              <span class="skill-pill" data-i18n="skills.g2.powerbi">Power BI (sedang dipelajari)</span>
+            </div>
+          </div>
+          <div class="skill-app-note" data-i18n-html="skills.g2.note">
+            <strong>Penerapan:</strong> Dashboard interaktif Tableau (US Airline Delay), eksplorasi &amp; agregasi transaksi e-commerce di MySQL &amp; Excel, dan EDA visual Titanic di Python.
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div>
+            <div class="mono" style="font-size:11.5px;font-weight:700;color:#0038FF;" data-i18n="skills.g3.k">03 // DATABASE &amp; SOFT SKILLS</div>
+            <h3 style="font-size:18px;font-weight:800;margin-top:4px;letter-spacing:-0.02em;" data-i18n="skills.g3.heading">Analytical Rigor &amp; Workflow</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">Relational Database (MySQL)</span>
+              <span class="skill-pill">Git / GitHub</span>
+              <span class="skill-pill" data-i18n="skills.g3.analytical">Berpikir Analitis</span>
+              <span class="skill-pill" data-i18n="skills.g3.problem">Pemecahan Masalah</span>
+              <span class="skill-pill" data-i18n="skills.g3.detail">Ketelitian &amp; Audit Data</span>
+              <span class="skill-pill" data-i18n="skills.g3.teamwork">Kerja Sama Tim</span>
+            </div>
+          </div>
+          <div class="skill-app-note" data-i18n-html="skills.g3.note">
+            <strong>Penerapan:</strong> Query tabel relasional di MySQL, dokumentasi repositori analisis di GitHub, serta kolaborasi target harian lintas tim.
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:30px;">
+        <div class="carousel-topbar">
+          <div class="mono" style="font-size:11.5px;font-weight:700;color:#0038FF;" data-i18n="certs.kicker">
+            04 // SERTIFIKASI &amp; PELATIHAN DATA ANALYST (GESER / KLIK KARTU)
+          </div>
+          <div class="carousel-controls">
+            <span class="carousel-hint mono" data-i18n="carousel.swipeHint">Geser →</span>
+            <div id="certDots" class="carousel-dots" aria-hidden="true"></div>
+            <button type="button" id="certPrev" class="carousel-btn" aria-label="Previous certification">←</button>
+            <button type="button" id="certNext" class="carousel-btn" aria-label="Next certification">→</button>
+          </div>
+        </div>
+
+        <div id="certTrack" class="carousel-track">
+          <article class="cert-card" onclick="openCertModal(0)">
+            <div>
+              <div class="cert-banner cert-banner-karirnex">
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;">
+                  <span class="mono" style="background:#FFFFFF;color:#0038FF;font-size:10px;font-weight:700;padding:4px 10px;border-radius:9999px;">
+                    INTERMEDIATE • EXCEL &amp; SQL
+                  </span>
+                  <span class="mono" style="font-size:11.5px;color:#38BDF8;font-weight:700;">2025</span>
+                </div>
+
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;">
+                  <div>
+                    <div class="mono" style="font-size:10px;opacity:0.85;">KARIRNEX ACADEMY</div>
+                    <div style="font-size:20px;font-weight:900;letter-spacing:-0.02em;margin-top:2px;">
+                      Bootcamp Data Analyst
+                    </div>
+                  </div>
+                  <div class="cert-seal mono" style="background:#38BDF8;color:#111212;border:2px solid #FFFFFF;">
+                    DATA
+                  </div>
+                </div>
+              </div>
+
+              <div style="margin-top:16px;">
+                <div class="mono" style="font-size:11px;font-weight:700;color:#0038FF;margin-bottom:6px;" data-i18n="certs.compHeading">
+                  CAKUPAN KOMPETENSI UTAMA
+                </div>
+                <ul class="cert-comp-list" data-i18n-html="certs.c0.list">
+                  <li><strong>Data Cleaning &amp; SQL Querying:</strong> Pembersihan dataset mentah, penanganan missing value, dan agregasi data dengan SQL.</li>
+                  <li><strong>Python EDA &amp; Statistik:</strong> Eksplorasi distribusi dan korelasi data menggunakan Python (pandas, seaborn, matplotlib).</li>
+                  <li><strong>Business Dashboarding:</strong> Penyusunan visualisasi interaktif dan storytelling insight menggunakan Tableau dan Excel.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div style="display:flex;align-items:center;justify-content:space-between;padding-top:12px;border-top:1px solid rgba(17,18,18,0.1);">
+              <span class="mono" style="font-size:11px;color:#64748B;">KARIRNEX • NOV 2025</span>
+              <span class="repo-mini-link mono">
+                <span data-i18n="certs.detailBtn">Detail &amp; Sertifikat</span>
+                <span>↗</span>
+              </span>
+            </div>
+          </article>
+
+          <article class="cert-card" onclick="openCertModal(1)">
+            <div>
+              <div class="cert-banner cert-banner-digitalskola">
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;">
+                  <span class="mono" style="background:#38BDF8;color:#111212;font-size:10px;font-weight:700;padding:4px 10px;border-radius:9999px;" data-i18n="certs.c1.badge">
+                    PELATIHAN SEDANG BERJALAN
+                  </span>
+                  <span class="mono" style="font-size:11.5px;color:#38BDF8;font-weight:700;">ON-GOING</span>
+                </div>
+
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;">
+                  <div>
+                    <div class="mono" style="font-size:10px;opacity:0.85;">DIGITAL SKOLA</div>
+                    <div style="font-size:20px;font-weight:900;letter-spacing:-0.02em;margin-top:2px;">
+                      Business Intelligence Bootcamp
+                    </div>
+                  </div>
+                  <div class="cert-seal mono" style="background:#FFFFFF;color:#0F172A;border:2px solid #38BDF8;">
+                    BI
+                  </div>
+                </div>
+              </div>
+
+              <div style="margin-top:16px;">
+                <div class="mono" style="font-size:11px;font-weight:700;color:#0038FF;margin-bottom:6px;" data-i18n="certs.c1.focusHeading">
+                  FOKUS PENGEMBANGAN AKTIF
+                </div>
+                <ul class="cert-comp-list" data-i18n-html="certs.c1.list">
+                  <li><strong>Business Intelligence Workflow:</strong> Pemodelan metrik bisnis dan KPI untuk kebutuhan pelaporan manajemen.</li>
+                  <li><strong>Power BI (Sedang Dipelajari):</strong> Eksplorasi Power BI untuk memperluas kapabilitas dashboarding selain Tableau &amp; Excel.</li>
+                  <li><strong>SQL &amp; Analytical Storytelling:</strong> Penguatan analisis lintas tabel dan penyajian rekomendasi berbasis data.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div style="display:flex;align-items:center;justify-content:space-between;padding-top:12px;border-top:1px solid rgba(17,18,18,0.1);">
+              <span class="mono" style="font-size:11px;color:#64748B;" data-i18n="certs.c1.footer">DIGITAL SKOLA • BERJALAN</span>
+              <span class="repo-mini-link mono">
+                <span data-i18n="certs.detailBtn">Detail &amp; Sertifikat</span>
+                <span>↗</span>
+              </span>
+            </div>
+          </article>
+
+          <article class="cert-card" onclick="openCertModal(2)">
+            <div>
+              <div class="cert-banner cert-banner-revou">
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;">
+                  <span class="mono" style="background:#FFFFFF;color:#111212;font-size:10px;font-weight:700;padding:4px 10px;border-radius:9999px;">
+                    2-WEEKS MINI COURSE
+                  </span>
+                  <span class="mono" style="font-size:11.5px;color:#FDE047;font-weight:700;">2024</span>
+                </div>
+
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;">
+                  <div>
+                    <div class="mono" style="font-size:10px;opacity:0.88;">REVOU</div>
+                    <div style="font-size:20px;font-weight:900;letter-spacing:-0.02em;margin-top:2px;">
+                      Intro to Data Analytics
+                    </div>
+                  </div>
+                  <div class="cert-seal mono" style="background:#FACC15;color:#111212;border:2px solid #FFFFFF;">
+                    REVO
+                  </div>
+                </div>
+              </div>
+
+              <div style="margin-top:16px;">
+                <div class="mono" style="font-size:11px;font-weight:700;color:#0038FF;margin-bottom:6px;" data-i18n="certs.compHeading">
+                  CAKUPAN KOMPETENSI UTAMA
+                </div>
+                <ul class="cert-comp-list" data-i18n-html="certs.c2.list">
+                  <li><strong>Fondasi Data Analytics:</strong> Pemahaman siklus analisis data, perumusan masalah bisnis, dan metrik dasar.</li>
+                  <li><strong>Eksplorasi &amp; Interpretasi:</strong> Penyusunan ringkasan data dan pembacaan tren untuk pengambilan keputusan.</li>
+                  <li><strong>Sertifikat Terbit:</strong> Diselesaikan pada 5 Juli 2024 sebagai pijakan awal karier Data Analyst.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div style="display:flex;align-items:center;justify-content:space-between;padding-top:12px;border-top:1px solid rgba(17,18,18,0.1);">
+              <span class="mono" style="font-size:11px;color:#64748B;">REVOU • JUL 2024</span>
+              <span class="repo-mini-link mono">
+                <span data-i18n="certs.detailBtn">Detail &amp; Sertifikat</span>
+                <span>↗</span>
+              </span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- NUDGE HORIZONTAL TICK MEASUREMENT RULER -->
+    <div class="ruler-wrap">
+      <div class="nudge-ruler" aria-hidden="true"></div>
+    </div>
+
+    <!-- ========================================================================
+         4. WORK EXPERIENCE TIMELINE (#experience)
+         ======================================================================== -->
+    <section id="experience" class="section">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker mono" data-i18n="exp.kicker">PENGALAMAN KERJA &amp; DATA OPS (03)</span>
+          <h2 class="section-title"><span data-i18n="exp.title">Work Experience</span><span style="color:#38BDF8;">.</span></h2>
+        </div>
+        <span class="handwritten" style="color:#0038FF;font-size:22px;font-weight:700;" data-i18n="exp.note">
+          ketelitian operasional skala besar!
+        </span>
+      </div>
+
+      <div class="exp-stack">
+        <div class="exp-card">
+          <div class="exp-head">
+            <div>
+              <h3 class="exp-role">Data Annotator</h3>
+              <div class="exp-company">PT Dalligent Solusi Indonesia</div>
+            </div>
+            <span class="exp-date mono" data-i18n="exp.e0.date">Februari 2026 – September 2026</span>
+          </div>
+
+          <div class="exp-metrics-strip mono">
+            <span class="exp-metric-badge" style="background:#E0F2FE;border-color:#38BDF8;" data-i18n="exp.e0.m1">1.500+ Bounding Box / Hari</span>
+            <span class="exp-metric-badge" data-i18n="exp.e0.m2">5 Scene 3D OCC (LiDAR) / Hari</span>
+            <span class="exp-metric-badge">2D TSR • Traffic Light • QA</span>
+          </div>
+
+          <ul class="exp-list" data-i18n-html="exp.e0.list">
+            <li>Mengolah dan mengklasifikasikan data visual untuk proyek <strong>2D Traffic Sign (TSR)</strong>, <strong>2D Traffic Light</strong> (pelabelan status lampu menyala: <em>Red, Yellow, Green</em>), dan <strong>3D Occupancy (OCC)</strong> dalam mendukung pengembangan AI autonomous driving.</li>
+            <li>Menyelesaikan rata-rata <strong>1.500+ bounding box per hari</strong> pada proyek 2D Traffic Sign Recognition (TSR) sesuai pedoman anotasi dan standar kualitas proyek.</li>
+            <li>Menyelesaikan rata-rata <strong>5 scene OCC per hari</strong> melalui anotasi rambu pada <strong>LiDAR point clouds</strong>, segmentasi berbasis warna &amp; referensi gambar 2D, serta klasifikasi spasial 3D.</li>
+            <li>Meninjau hasil anotasi, melakukan QC untuk mengidentifikasi kesalahan/anomali, dan memberikan umpan balik guna menjaga akurasi serta konsistensi dataset.</li>
+          </ul>
+        </div>
+
+        <div class="exp-card">
+          <div class="exp-head">
+            <div>
+              <h3 class="exp-role" data-i18n="exp.e1.role">Data Entry — Project Based, Remote</h3>
+              <div class="exp-company">Govokasi</div>
+            </div>
+            <span class="exp-date mono" data-i18n="exp.e1.date">Oktober 2025</span>
+          </div>
+
+          <div class="exp-metrics-strip mono">
+            <span class="exp-metric-badge" style="background:#E0F2FE;border-color:#38BDF8;" data-i18n="exp.e1.m1">43.000+ Gambar Diproses</span>
+            <span class="exp-metric-badge" data-i18n="exp.e1.m2">Standardisasi Penamaan Brand</span>
+            <span class="exp-metric-badge" data-i18n="exp.e1.m3">Klasifikasi Kategori Industri</span>
+          </div>
+
+          <ul class="exp-list" data-i18n-html="exp.e1.list">
+            <li>Mengklasifikasikan dan merevisi lebih dari <strong>43.000 data gambar</strong> agar dataset tersusun rapi dan siap digunakan untuk tahap analisis/pemodelan.</li>
+            <li>Memvalidasi kategori industri melalui pemeriksaan visual dan memastikan konsistensi klasifikasi data.</li>
+            <li>Menstandarkan penamaan brand agar data konsisten, seragam, dan mudah diidentifikasi.</li>
+            <li>Berkolaborasi dengan tim untuk menyelesaikan target pengolahan data sesuai tenggat waktu.</li>
+          </ul>
+        </div>
+
+        <div class="exp-card">
+          <div class="exp-head">
+            <div>
+              <h3 class="exp-role" data-i18n="exp.e2.role">Registrasi Medical Check-Up (Freelance)</h3>
+              <div class="exp-company">PT Galaxy Medika Perkasa</div>
+            </div>
+            <span class="exp-date mono" data-i18n="exp.e2.date">Agustus 2025</span>
+          </div>
+
+          <div class="exp-metrics-strip mono">
+            <span class="exp-metric-badge" style="background:#E0F2FE;border-color:#38BDF8;" data-i18n="exp.e2.m1">200+ Pasien / Hari</span>
+            <span class="exp-metric-badge" data-i18n="exp.e2.m2">Verifikasi Data Administrasi &amp; Medis</span>
+          </div>
+
+          <ul class="exp-list" data-i18n-html="exp.e2.list">
+            <li>Menangani registrasi dan verifikasi lebih dari <strong>200 pasien per hari</strong> dalam kegiatan medical check-up untuk klien korporasi.</li>
+            <li>Memasukkan dan memverifikasi data administrasi serta hasil pemeriksaan dasar untuk mendukung kelengkapan pencatatan.</li>
+            <li>Memeriksa informasi pasien dan alur registrasi untuk memastikan data terdokumentasi dengan baik tanpa duplikasi.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- NUDGE HORIZONTAL TICK MEASUREMENT RULER -->
+    <div class="ruler-wrap">
+      <div class="nudge-ruler" aria-hidden="true"></div>
+    </div>
+
+    <!-- ========================================================================
+         5. SELECTED PROJECTS & CASE STUDIES (#projects)
+         ======================================================================== -->
+    <section id="projects" class="section">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker mono" data-i18n="projects.kicker">DATA ANALYTICS CASE STUDIES (04)</span>
+          <h2 class="section-title"><span data-i18n="projects.title">Selected Projects</span><span style="color:#38BDF8;">.</span></h2>
+        </div>
+
+        <div class="filter-tabs" id="filterTabs">
+          <button type="button" class="filter-btn active" data-filter="all" data-i18n="projects.filterAll">All (04)</button>
+          <button type="button" class="filter-btn" data-filter="data">Data Analysis</button>
+          <button type="button" class="filter-btn" data-filter="sql">SQL &amp; BI</button>
+          <button type="button" class="filter-btn" data-filter="qa">Data Ops &amp; QA</button>
+        </div>
+      </div>
+
+      <div class="carousel-topbar">
+        <span class="carousel-hint mono" data-i18n="projects.slideHint">Geser atau gunakan panah untuk melihat semua proyek • Klik kartu untuk Case Study</span>
+        <div class="carousel-controls">
+          <div id="projectDots" class="carousel-dots" aria-hidden="true"></div>
+          <button type="button" id="projectPrev" class="carousel-btn" aria-label="Previous project">←</button>
+          <button type="button" id="projectNext" class="carousel-btn" aria-label="Next project">→</button>
+        </div>
+      </div>
+
+      <div class="carousel-track" id="projectsTrack">
+        <!-- PROJECT 01 -->
+        <article class="work-card" data-categories="data sql" onclick="openCaseModal(0)">
+          <div class="work-preview preview-dark">
+            <div class="preview-top mono">
+              <span class="preview-pill" style="background:#38BDF8;color:#111212;">TABLEAU DASHBOARD</span>
+              <span style="opacity:0.75;">2016–2022 DATASET</span>
+            </div>
+
+            <div style="margin: 14px 0;">
+              <div class="mono" style="font-size:10px;opacity:0.65;">ROOT CAUSE COMPARISON</div>
+              <div style="font-size:20px;font-weight:800;margin-bottom:8px;">Late Aircraft vs. Carrier Delay</div>
+              <img src="assets/images/projects/airline-dashboard.png" alt="Dashboard Tableau US Airline Delay: peta bandara, delay per maskapai, dan tren tahunan" loading="lazy" style="width:100%;height:auto;display:block;border-radius:6px;" />
+            </div>
+
+            <div class="preview-footer mono">
+              <span data-i18n="projects.p0.footer">MASKAPAI • BANDARA • TREN TAHUNAN</span>
+              <span style="color:#38BDF8;font-weight:700;">CASE 01</span>
+            </div>
+          </div>
+
+          <div class="work-meta">
+            <div>
+              <h3 class="work-title">US Airline Delay Analysis (2016–2022)</h3>
+              <p class="work-desc" data-i18n="projects.p0.desc">Visualisasi tren multi-tahun keterlambatan maskapai AS, bandara terdampak, dan perbandingan Late Aircraft vs. Carrier Delay di Tableau.</p>
+              <div class="work-actions-row mono">
+                <a href="https://github.com/reyfa18/analisis_data_US_airline_delay" target="_blank" rel="noopener noreferrer" class="repo-mini-link" onclick="event.stopPropagation();">
+                  <span>GitHub Repo</span>
+                  <span>↗</span>
+                </a>
+                <a href="https://public.tableau.com/views/DashboardUSAirlaneDelay/DashboardUSAirlineDelay" target="_blank" rel="noopener noreferrer" class="repo-mini-link" onclick="event.stopPropagation();">
+                  <span>Tableau Public</span>
+                  <span>↗</span>
+                </a>
+                <span style="font-size:11px;color:#64748B;" data-i18n="projects.clickHint">Klik kartu untuk Case Study</span>
+              </div>
+            </div>
+            <span class="arrow-circle">↗</span>
+          </div>
+        </article>
+
+        <!-- PROJECT 02 -->
+        <article class="work-card" data-categories="data sql" onclick="openCaseModal(1)">
+          <div class="work-preview preview-slate">
+            <div class="preview-top mono">
+              <span class="preview-pill" style="background:#0038FF;color:#FFFFFF;">SQL &amp; EXCEL</span>
+              <span style="color:#0038FF;font-weight:700;">2010–2011 DATASET</span>
+            </div>
+
+            <div style="margin: 14px 0;">
+              <div class="mono" style="font-size:10px;color:#64748B;">MONTHLY REVENUE &amp; PARETO SEGMENT</div>
+              <div style="font-size:20px;font-weight:800;margin-bottom:8px;">Monthly Revenue &amp; Customer EDA</div>
+              <img src="assets/images/projects/ecommerce-1.jpg" alt="Query SQL dan grafik tren pendapatan bulanan E-Commerce Sales Analysis" loading="lazy" style="width:100%;height:auto;display:block;border-radius:6px;border:1px solid rgba(17,18,18,0.1);background:#fff;" />
+            </div>
+
+            <div class="preview-footer mono">
+              <span style="color:#64748B;" data-i18n="projects.p1.footer">REVENUE TREND • PRODUK • PELANGGAN</span>
+              <span style="color:#0038FF;font-weight:700;">CASE 02</span>
+            </div>
+          </div>
+
+          <div class="work-meta">
+            <div>
+              <h3 class="work-title" data-i18n="projects.p1.title">E-Commerce Sales Analysis (SQL &amp; Excel)</h3>
+              <p class="work-desc" data-i18n="projects.p1.desc">Pembersihan data transaksi e-commerce dan Exploratory Data Analysis di MySQL &amp; Excel untuk memetakan tren pendapatan Q4, produk terlaris, dan pelanggan utama.</p>
+              <div class="work-actions-row mono">
+                <a href="https://github.com/reyfa18/E-Commerce-Sales-Analysis-using-SQL" target="_blank" rel="noopener noreferrer" class="repo-mini-link" onclick="event.stopPropagation();">
+                  <span>GitHub Repo</span>
+                  <span>↗</span>
+                </a>
+                <span style="font-size:11px;color:#64748B;" data-i18n="projects.clickHint">Klik kartu untuk Case Study</span>
+              </div>
+            </div>
+            <span class="arrow-circle">↗</span>
+          </div>
+        </article>
+
+        <!-- PROJECT 03 -->
+        <article class="work-card" data-categories="data" onclick="openCaseModal(2)">
+          <div class="work-preview preview-white">
+            <div class="preview-top mono">
+              <span class="preview-pill" style="background:#111212;color:#FFFFFF;">PYTHON EDA</span>
+              <span style="color:#64748B;">PANDAS • SEABORN • MATPLOTLIB</span>
+            </div>
+
+            <div style="margin: 14px 0;"><img src="assets/images/projects/titanic-distribusi-umur.png" alt="Histogram distribusi umur penumpang Titanic" loading="lazy" style="width:100%;height:auto;display:block;border-radius:6px;background:#fff;" /></div>
+
+            <div class="preview-footer mono">
+              <span style="color:#64748B;" data-i18n="projects.p2.footer">MISSING VALUE CHECK • DISTRIBUSI UMUR</span>
+              <span style="color:#0038FF;font-weight:700;">CASE 03</span>
+            </div>
+          </div>
+
+          <div class="work-meta">
+            <div>
+              <h3 class="work-title" data-i18n="projects.p2.title">Analisis Data Penumpang Titanic (EDA)</h3>
+              <p class="work-desc" data-i18n="projects.p2.desc">Eksplorasi struktur data, pengecekan missing value, statistik deskriptif, dan visualisasi distribusi umur penumpang menggunakan Python (pandas, seaborn, matplotlib).</p>
+              <div class="work-actions-row mono">
+                <a href="https://github.com/reyfa18/analisis_data_penumpang_titanic" target="_blank" rel="noopener noreferrer" class="repo-mini-link" onclick="event.stopPropagation();">
+                  <span>GitHub Repo</span>
+                  <span>↗</span>
+                </a>
+                <span style="font-size:11px;color:#64748B;" data-i18n="projects.clickHint">Klik kartu untuk Case Study</span>
+              </div>
+            </div>
+            <span class="arrow-circle">↗</span>
+          </div>
+        </article>
+
+        <!-- PROJECT 04 -->
+        <article class="work-card" data-categories="qa" onclick="openCaseModal(3)">
+          <div class="work-preview preview-sky">
+            <div class="preview-top mono">
+              <span class="preview-pill" style="background:#0038FF;color:#FFFFFF;">PRODUCTION DATA OPS &amp; QA</span>
+              <span style="color:#0038FF;font-weight:700;">2025–2026</span>
+            </div>
+
+            <div style="margin: 14px 0;">
+              <div style="font-size:19px;font-weight:900;letter-spacing:-0.02em;line-height:1.18;" data-i18n="projects.p3.bannerTitle">
+                High-Throughput 2D/3D Annotation &amp; 43.000+ Dataset QA
+              </div>
+              <p style="font-size:12.5px;color:#26292E;margin:6px 0 10px;" data-i18n="projects.p3.bannerDesc">
+                Menjamin akurasi dan konsistensi dataset skala produksi untuk AI autonomous driving (TSR, Traffic Light &amp; 3D OCC LiDAR) serta standardisasi brand.
+              </p>
+
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+                <div style="grid-column:span 2;background:#FFFFFF;border:1px solid rgba(17,18,18,0.12);border-radius:8px;overflow:hidden;">
+                  <img src="assets/images/projects/annotation-2d-tsr.jpg" alt="Anotasi bounding box 2D Traffic Sign Recognition (TSR)" loading="lazy" style="width:100%;height:74px;object-fit:cover;display:block;" />
+                </div>
+                <div style="background:#FFFFFF;border:1px solid rgba(17,18,18,0.12);border-radius:8px;overflow:hidden;">
+                  <img src="assets/images/projects/annotation-2d-traffic-light.jpg" alt="Anotasi bounding box 2D Traffic Light dan status lampu" loading="lazy" style="width:100%;height:96px;object-fit:cover;display:block;" />
+                </div>
+                <div style="background:#111212;border:1px solid rgba(17,18,18,0.12);border-radius:8px;overflow:hidden;">
+                  <img src="assets/images/projects/annotation-3d-occ-lidar.jpg" alt="Segmentasi 3D Occupancy (OCC) pada LiDAR point clouds" loading="lazy" style="width:100%;height:96px;object-fit:cover;display:block;" />
+                </div>
+              </div>
+            </div>
+
+            <div class="preview-footer mono">
+              <span>2D TSR &amp; LIGHT • 3D LIDAR OCC • BRAND STD</span>
+              <span style="color:#0038FF;font-weight:700;">CASE 04</span>
+            </div>
+          </div>
+
+          <div class="work-meta">
+            <div>
+              <h3 class="work-title">Autonomous AI Visual Annotation &amp; Brand Dataset QA</h3>
+              <p class="work-desc" data-i18n="projects.p3.desc">Pengolahan 1.500+ bounding box/hari (2D TSR), pelabelan lampu lalu lintas, 5 scene/hari (3D OCC LiDAR) di PT Dalligent Solusi Indonesia, serta validasi 43.000+ gambar di Govokasi.</p>
+              <div class="work-actions-row mono">
+                <span style="font-size:11px;color:#64748B;" data-i18n="projects.clickHint">Klik kartu untuk Case Study</span>
+              </div>
+            </div>
+            <span class="arrow-circle">↗</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         6. CONTACT / LET'S WORK TOGETHER BANNER (#contact)
+         ======================================================================== -->
+    <section id="contact">
+      <div class="cta-banner">
+        <div>
+          <span class="mono" style="background:#38BDF8;color:#111212;font-size:11px;font-weight:700;padding:5px 14px;border-radius:9999px;display:inline-block;" data-i18n="contact.badge">
+            OPEN FOR JUNIOR DATA ANALYST ROLES
+          </span>
+          <h2 class="cta-title">
+            Let's work together<span style="color:#38BDF8;">.</span>
+          </h2>
+          <p style="margin-top:12px;color:rgba(255,255,255,0.8);font-size:14.5px;max-width:560px;" data-i18n="contact.desc">
+            Kab. Bekasi, Indonesia • (+62) 898 7944 081 • Siap berkontribusi penuh waktu atau magang pada posisi Junior Data Analyst maupun Business Intelligence Analyst.
+          </p>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:10px;align-items:flex-start;">
+          <button
+            type="button"
+            class="btn btn-sky"
+            onclick="copyEmail()"
+          >
+            <span>rayhanfadhilah01@gmail.com</span>
+            <span class="mono" style="background:#111212;color:#FFFFFF;font-size:10px;padding:2px 8px;border-radius:9999px;" data-i18n="contact.copyBtn">SALIN</span>
+          </button>
+
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <button
+              type="button"
+              class="btn"
+              style="background:transparent;color:#FFFFFF;border-color:rgba(255,255,255,0.28);padding:8px 14px;font-size:12px;"
+              onclick="copyPhone()"
+            >
+              (+62) 898 7944 081
+            </button>
+            <a
+              href="https://github.com/reyfa18"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn"
+              style="background:transparent;color:#FFFFFF;border-color:rgba(255,255,255,0.28);padding:8px 14px;font-size:12px;"
+            >
+              GitHub ↗
+            </a>
+            <a
+              href="https://www.linkedin.com/in/rayhanfadhilah/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn"
+              style="background:transparent;color:#FFFFFF;border-color:rgba(255,255,255,0.28);padding:8px 14px;font-size:12px;"
+            >
+              LinkedIn ↗
+            </a>
+            <button
+              type="button"
+              class="btn"
+              style="background:rgba(56,189,248,0.16);color:#38BDF8;border-color:#38BDF8;padding:8px 14px;font-size:12px;"
+              onclick="openCvModal()"
+              data-i18n="contact.cvBtn"
+            >
+              Lihat / Cetak CV ↗
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner mono">
+      <div style="display:flex;align-items:center;gap:8px;color:#111212;font-weight:700;">
+        <span class="sky-dot"></span>
+        <span>© 2026 RAYHAN FADHILAH — KAB. BEKASI</span>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+        <a href="#about">ABOUT</a>
+        <span>•</span>
+        <a href="#skills">SKILLS</a>
+        <span>•</span>
+        <a href="#experience">EXPERIENCE</a>
+        <span>•</span>
+        <a href="#projects">PROJECTS</a>
+        <span>•</span>
+        <a href="#contact">CONTACT</a>
+      </div>
+      <a href="#hero" style="background:#FFFFFF;border:1px solid rgba(17,18,18,0.14);padding:5px 14px;border-radius:9999px;color:#111212;font-weight:700;" data-i18n="footer.backTop">
+        Kembali ke atas ↑
+      </a>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       CASE STUDY DETAIL MODAL
+       ========================================================================== -->
+  <div id="caseModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="cmTitle" onclick="if(event.target===this) closeCaseModal()">
+    <div class="modal-card">
+      <div style="display:flex;align-items:center;justify-content:space-between;padding-bottom:14px;border-bottom:1px solid rgba(17,18,18,0.1);gap:10px;">
+        <span id="cmBadge" class="mono" style="background:#38BDF8;color:#111212;font-size:11px;font-weight:700;padding:4px 12px;border-radius:9999px;">CASE STUDY</span>
+        <button type="button" class="nav-pill nav-pill-cv mono" onclick="closeCaseModal()" data-i18n="modal.close">TUTUP ✕</button>
+      </div>
+
+      <h3 id="cmTitle" style="font-size:23px;font-weight:900;margin-top:16px;letter-spacing:-0.02em;">Judul Proyek</h3>
+      <p id="cmSub" style="font-size:13.5px;color:#0038FF;font-weight:700;margin-top:3px;">Subjudul</p>
+
+      <div id="cmMetrics" class="modal-metrics-grid"></div>
+
+      <div style="margin-top:18px;display:flex;flex-direction:column;gap:14px;font-size:14px;">
+        <div>
+          <div class="mono" style="font-size:11px;font-weight:700;color:#0038FF;margin-bottom:4px;" data-i18n="modal.case.sec1">01 // LATAR BELAKANG &amp; PROBLEM</div>
+          <p id="cmProblem"></p>
+        </div>
+        <div>
+          <div class="mono" style="font-size:11px;font-weight:700;color:#0038FF;margin-bottom:4px;" data-i18n="modal.case.sec2">02 // METODOLOGI &amp; PROSES</div>
+          <p id="cmMethodology"></p>
+        </div>
+        <div>
+          <div class="mono" style="font-size:11px;font-weight:700;color:#0038FF;margin-bottom:4px;" data-i18n="modal.case.sec3">03 // KEY INSIGHTS &amp; HASIL</div>
+          <p id="cmInsights"></p>
+        </div>
+        <div class="case-impact-box">
+          <div class="mono" style="font-size:11px;font-weight:700;color:#0038FF;margin-bottom:4px;" data-i18n="modal.case.sec4">04 // RELEVANSI &amp; DAMPAK KEPUTUSAN</div>
+          <p id="cmImpact"></p>
+        </div>
+        <div id="cmMediaWrap">
+          <div class="mono" style="font-size:11px;font-weight:700;color:#0038FF;margin-bottom:8px;" data-i18n="modal.case.sec5">05 // HASIL &amp; BUKTI PROYEK</div>
+          <div id="cmMedia" class="case-media"></div>
+        </div>
+      </div>
+
+      <div style="margin-top:20px;padding-top:14px;border-top:1px solid rgba(17,18,18,0.1);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;">
+        <div id="cmTags" style="display:flex;flex-wrap:wrap;gap:6px;"></div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a id="cmRepoBtn" href="https://github.com/reyfa18" target="_blank" rel="noopener noreferrer" class="btn btn-sky" style="padding:8px 16px;font-size:12px;" data-i18n="modal.case.repoBtn">
+            Buka GitHub Repo ↗
+          </a>
+          <button type="button" class="btn btn-dark" style="padding:8px 16px;font-size:12px;" onclick="closeCaseModal();" data-i18n="modal.done">
+            Selesai
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       CERTIFICATION DETAIL MODAL
+       ========================================================================== -->
+  <div id="certModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="certModalTitle" onclick="if(event.target===this) closeCertModal()">
+    <div class="modal-card">
+      <div style="display:flex;align-items:center;justify-content:space-between;padding-bottom:14px;border-bottom:1px solid rgba(17,18,18,0.1);gap:10px;">
+        <span id="certModalBadge" class="mono" style="background:#38BDF8;color:#111212;font-size:11px;font-weight:700;padding:4px 12px;border-radius:9999px;">SERTIFIKASI</span>
+        <button type="button" class="nav-pill nav-pill-cv mono" onclick="closeCertModal()" data-i18n="modal.close">TUTUP ✕</button>
+      </div>
+
+      <h3 id="certModalTitle" style="font-size:23px;font-weight:900;margin-top:16px;letter-spacing:-0.02em;">Judul Sertifikasi</h3>
+      <p id="certModalIssuer" style="font-size:13.5px;color:#0038FF;font-weight:700;margin-top:3px;">Penerbit</p>
+
+      <div id="certModalMeta" class="modal-metrics-grid"></div>
+
+      <div style="margin-top:18px;display:flex;flex-direction:column;gap:14px;font-size:14px;">
+        <div>
+          <div class="mono" style="font-size:11px;font-weight:700;color:#0038FF;margin-bottom:4px;" data-i18n="modal.cert.sec1">01 // RINGKASAN KREDENSIAL</div>
+          <p id="certModalSummary"></p>
+        </div>
+        <div>
+          <div class="mono" style="font-size:11px;font-weight:700;color:#0038FF;margin-bottom:4px;" data-i18n="modal.cert.sec2">02 // UNIT KOMPETENSI &amp; MATERI</div>
+          <ul id="certModalUnits" style="padding-left:18px;display:flex;flex-direction:column;gap:4px;"></ul>
+        </div>
+        <div>
+          <div class="mono" style="font-size:11px;font-weight:700;color:#0038FF;margin-bottom:4px;" data-i18n="modal.cert.sec3">03 // PENERAPAN DI PROYEK NYATA</div>
+          <p id="certModalApplication"></p>
+        </div>
+        <div id="certModalImageWrap" style="display:none;">
+          <div class="mono" style="font-size:11px;font-weight:700;color:#0038FF;margin-bottom:8px;" data-i18n="modal.cert.sec4">04 // DOKUMEN SERTIFIKAT</div>
+          <figure class="cert-modal-figure">
+            <img id="certModalImage" src="" alt="" loading="lazy" />
+            <figcaption id="certModalImageCap" class="mono"></figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div style="margin-top:20px;padding-top:14px;border-top:1px solid rgba(17,18,18,0.1);display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:10px;">
+        <div id="certModalTags" style="display:flex;flex-wrap:wrap;gap:6px;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       ATS-READY PRINTABLE CV MODAL
+       ========================================================================== -->
+  <div id="cvModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="cvModalHeading" onclick="if(event.target===this) closeCvModal()">
+    <div class="modal-card cv-modal-card">
+      <div class="cv-toolbar">
+        <div class="mono" style="font-size:12px;font-weight:700;display:flex;align-items:center;gap:8px;">
+          <span class="sky-dot"></span>
+          <span>CURRICULUM VITAE — RAYHAN FADHILAH</span>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a href="assets/docs/CV_Rayhan_Fadhilah_Data_Analyst.pdf" download class="btn btn-surface" style="padding:6px 12px;font-size:11.5px;" data-i18n="cv.downloadPdf">Unduh PDF ↓</a>
+          <button type="button" class="btn btn-dark" style="padding:6px 14px;font-size:11.5px;background:#0038FF;" onclick="window.print()" data-i18n="cv.print">Print / Save PDF ⎙</button>
+          <button type="button" class="nav-pill nav-pill-cv mono" onclick="closeCvModal()" data-i18n="modal.close">TUTUP ✕</button>
+        </div>
+      </div>
+
+      <div id="cvPrintSheet" class="cv-body">
+        <div style="border-bottom:2px solid #111212;padding-bottom:12px;">
+          <h2 id="cvModalHeading" style="font-size:24px;font-weight:900;letter-spacing:-0.02em;">RAYHAN FADHILAH</h2>
+          <p style="font-size:13px;color:#26292E;margin-top:4px;">
+            Kab. Bekasi | (+62) 898 7944 081 | rayhanfadhilah01@gmail.com | linkedin.com/in/rayhanfadhilah | github.com/reyfa18
+          </p>
+        </div>
+
+        <div>
+          <div class="cv-sec-title" data-i18n="cv.summaryTitle">RINGKASAN PROFESIONAL</div>
+          <p data-i18n="cv.summaryText">
+            Lulusan S1 Sistem Informasi dengan pengalaman dalam pengolahan, validasi, klasifikasi, dan penjaminan kualitas data. Terbiasa menangani dataset berskala besar serta memeriksa konsistensi data. Memiliki pengalaman proyek analisis dan visualisasi data menggunakan Python dan Tableau, serta keterampilan menggunakan SQL/MySQL, Microsoft Excel, dan Google Sheets. Tertarik berkarier sebagai Junior Data Analyst dengan fokus pada data cleaning, exploratory data analysis (EDA), visualisasi, dan penyusunan insight untuk mendukung pengambilan keputusan berbasis data.
+          </p>
+        </div>
+
+        <div>
+          <div class="cv-sec-title" data-i18n="cv.skillsTitle">KETERAMPILAN UTAMA</div>
+          <ul style="padding-left:18px;display:flex;flex-direction:column;gap:4px;" data-i18n-html="cv.skillsList">
+            <li><strong>Data Analysis &amp; QA:</strong> Data Cleaning, Data Validation, Data Classification, Data Quality Assurance, Exploratory Data Analysis (EDA), Dashboard &amp; Data Visualization</li>
+            <li><strong>Tools &amp; Programming:</strong> Python (pandas, matplotlib, seaborn), SQL/MySQL, Tableau, Microsoft Excel, Google Sheets, Power BI (sedang dipelajari)</li>
+            <li><strong>Soft Skills &amp; Workflow:</strong> Berpikir Analitis, Pemecahan Masalah, Ketelitian &amp; Audit Data, Manajemen Waktu, Kerja Sama Tim, Git/GitHub</li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="cv-sec-title" data-i18n="cv.eduTitle">PENDIDIKAN</div>
+          <div style="display:flex;justify-content:space-between;font-weight:800;gap:10px;flex-wrap:wrap;">
+            <span>Universitas Bina Sarana Informatika</span>
+            <span class="mono" style="font-size:12px;">2021 – 2025</span>
+          </div>
+          <div data-i18n="cv.eduDetail">S1 Sistem Informasi | IPK: 3,85 / 4,00</div>
+        </div>
+
+        <div>
+          <div class="cv-sec-title" data-i18n="cv.expTitle">PENGALAMAN KERJA</div>
+          <div style="display:flex;flex-direction:column;gap:14px;">
+            <div>
+              <div style="display:flex;justify-content:space-between;font-weight:800;gap:10px;flex-wrap:wrap;">
+                <span>PT DALLIGENT SOLUSI INDONESIA — Data Annotator</span>
+                <span class="mono" style="font-size:12px;font-weight:600;" data-i18n="exp.e0.date">Februari 2026 – September 2026</span>
+              </div>
+              <ul style="padding-left:18px;margin-top:4px;display:flex;flex-direction:column;gap:3px;" data-i18n-html="cv.exp0">
+                <li>Mengolah dan mengklasifikasikan data visual untuk proyek 2D Traffic Sign (TSR), 2D Traffic Light (status lampu menyala), dan 3D Occupancy (OCC) dalam mendukung pengembangan AI autonomous driving.</li>
+                <li>Menyelesaikan rata-rata 1.500+ bounding box per hari pada proyek 2D Traffic Sign Recognition (TSR) sesuai pedoman anotasi dan standar kualitas proyek.</li>
+                <li>Menyelesaikan rata-rata 5 scene OCC per hari melalui anotasi objek rambu pada LiDAR point clouds, segmentasi berbasis warna, serta klasifikasi spasial 3D.</li>
+                <li>Meninjau hasil anotasi, mengidentifikasi kesalahan, dan memberikan umpan balik untuk menjaga akurasi serta konsistensi dataset.</li>
+              </ul>
+            </div>
+
+            <div>
+              <div style="display:flex;justify-content:space-between;font-weight:800;gap:10px;flex-wrap:wrap;">
+                <span data-i18n="cv.exp1Header">GOVOKASI — Data Entry - Project Based, Remote</span>
+                <span class="mono" style="font-size:12px;font-weight:600;" data-i18n="exp.e1.date">Oktober 2025</span>
+              </div>
+              <ul style="padding-left:18px;margin-top:4px;display:flex;flex-direction:column;gap:3px;" data-i18n-html="cv.exp1">
+                <li>Mengklasifikasikan dan merevisi lebih dari 43.000 data gambar agar dataset tersusun dan siap digunakan.</li>
+                <li>Memvalidasi kategori industri melalui pemeriksaan visual dan memastikan konsistensi klasifikasi data.</li>
+                <li>Menstandarkan penamaan brand agar data konsisten dan mudah diidentifikasi.</li>
+                <li>Berkolaborasi dengan tim untuk menyelesaikan target pengolahan data sesuai tenggat waktu.</li>
+              </ul>
+            </div>
+
+            <div>
+              <div style="display:flex;justify-content:space-between;font-weight:800;gap:10px;flex-wrap:wrap;">
+                <span data-i18n="cv.exp2Header">PT Galaxy Medika Perkasa — Registrasi Medical Check-Up (Freelance)</span>
+                <span class="mono" style="font-size:12px;font-weight:600;" data-i18n="exp.e2.date">Agustus 2025</span>
+              </div>
+              <ul style="padding-left:18px;margin-top:4px;display:flex;flex-direction:column;gap:3px;" data-i18n-html="cv.exp2">
+                <li>Menangani registrasi lebih dari 200 pasien per hari dalam kegiatan medical check-up untuk klien korporasi.</li>
+                <li>Memasukkan dan memverifikasi data administrasi serta hasil pemeriksaan dasar untuk mendukung kelengkapan pencatatan.</li>
+                <li>Memeriksa informasi pasien dan alur registrasi untuk memastikan data terdokumentasi dengan baik tanpa duplikasi.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="cv-sec-title" data-i18n="cv.projTitle">PROYEK ANALISIS DATA</div>
+          <div style="display:flex;flex-direction:column;gap:10px;" data-i18n-html="cv.projList">
+            <div>
+              <div style="font-weight:800;">US Airline Delay Analysis 2016–2022 | Tableau (Personal Project)</div>
+              <ul style="padding-left:18px;margin-top:3px;">
+                <li>Menganalisis data keterlambatan penerbangan di Amerika Serikat periode 2016–2022 untuk memahami pola keterlambatan dan faktor yang berkaitan.</li>
+                <li>Membangun dashboard interaktif Tableau untuk menyajikan tren berdasarkan tahun, maskapai, penyebab keterlambatan (late aircraft delay &amp; carrier delay), dan lokasi bandara.</li>
+              </ul>
+            </div>
+            <div>
+              <div style="font-weight:800;">E-Commerce Sales Analysis | SQL &amp; Excel Visualization</div>
+              <ul style="padding-left:18px;margin-top:3px;">
+                <li>Membersihkan data transaksi e-commerce dan melakukan exploratory data analysis menggunakan SQL di MySQL serta visualisasi Excel untuk memetakan tren pendapatan bulanan, produk terlaris, dan perilaku belanja pelanggan.</li>
+              </ul>
+            </div>
+            <div>
+              <div style="font-weight:800;">Analisis Data Penumpang Titanic | Python (Personal Project)</div>
+              <ul style="padding-left:18px;margin-top:3px;">
+                <li>Melakukan exploratory data analysis (EDA) menggunakan Python, pandas, seaborn, dan matplotlib: pengecekan missing value, statistik deskriptif, dan visualisasi distribusi umur.</li>
+                <li>Membuat visualisasi distribusi umur penumpang dan merangkum kualitas data (891 baris, 15 kolom).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="cv-bottom-grid">
+          <div>
+            <div class="cv-sec-title" data-i18n="cv.certTitle">SERTIFIKASI &amp; PELATIHAN DATA ANALYST</div>
+            <ul style="padding-left:18px;" data-i18n-html="cv.certList">
+              <li>Bootcamp Data Analyst (Intermediate) - Karirnex, 2025</li>
+              <li>Business Intelligence Bootcamp - Digital Skola (sedang berjalan)</li>
+              <li>Intro to Data Analytics (Mini Course) - RevoU, 2024</li>
+            </ul>
+
+            <div class="cv-sec-title" style="margin-top:14px;" data-i18n="cv.langTitle">BAHASA</div>
+            <div data-i18n="cv.langText">Bahasa Indonesia (Aktif) | Bahasa Inggris (Dasar)</div>
+          </div>
+
+          <div>
+            <div class="cv-sec-title" data-i18n="cv.orgTitle">PENGALAMAN ORGANISASI</div>
+            <ul style="padding-left:18px;display:flex;flex-direction:column;gap:6px;" data-i18n-html="cv.orgList">
+              <li><strong>Bawaslu — Pengawas TPS (PTPS)</strong> (November 2024): Mengawasi proses pemungutan dan penghitungan suara sesuai prosedur serta menyampaikan laporan pengawasan tepat waktu.</li>
+              <li><strong>Karang Taruna RW — Pengurus</strong> (Agustus 2024 - Sep 2026): Berkolaborasi dalam penyelenggaraan kegiatan masyarakat, termasuk koordinasi perlengkapan, peserta, dan rangkaian acara.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="toast mono" role="status" aria-live="polite">
+    <span class="sky-dot"></span>
+    <span id="toastMsg">Disalin!</span>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,267 @@
+/* ==========================================================================
+   RESPONSIVE RULES — RAYHAN FADHILAH PORTFOLIO
+   Clean breakpoints without layout conflicts
+   ========================================================================== */
+
+/* Tablet & smaller desktop (< 960px): collapsible mobile navigation drawer */
+@media (max-width: 959px) {
+  .nav-menu-toggle {
+    display: inline-flex;
+  }
+
+  .nav-actions {
+    display: none;
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 0;
+    right: 0;
+    background-color: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(17, 18, 18, 0.14);
+    border-radius: 18px;
+    padding: 14px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+    box-shadow: 0 20px 44px -12px rgba(17, 18, 18, 0.18);
+    z-index: 45;
+  }
+
+  .nav-actions.is-open {
+    display: flex;
+  }
+
+  .nav-actions .nav-pill {
+    text-align: left;
+    padding: 10px 14px;
+    font-size: 13.5px;
+    border-radius: 12px;
+  }
+
+  .nav-actions .nav-pill-cta {
+    justify-content: center;
+    margin-top: 4px;
+  }
+
+  .nav-mobile-clock {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    color: var(--ink-muted);
+    padding: 8px 12px 4px;
+    border-top: 1px solid rgba(17, 18, 18, 0.08);
+    margin-top: 4px;
+  }
+
+  .hero-main-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .hero-right-panel {
+    display: contents;
+  }
+
+  .hero-left-col {
+    order: 0;
+  }
+
+  .hero-profile-photo {
+    order: -1;
+    width: min(100%, 260px);
+    margin: 0 auto;
+  }
+
+  .hero-profile-photo img {
+    height: 270px;
+  }
+
+  .hero-cta-group {
+    order: 1;
+  }
+
+  .social-links-row {
+    order: 2;
+  }
+}
+
+/* Tablet only (640px – 959px) */
+@media (min-width: 640px) and (max-width: 959px) {
+  .hero {
+    padding-top: 28px;
+    padding-bottom: 40px;
+  }
+
+  .hero-title {
+    font-size: clamp(3rem, 8vw, 4.5rem);
+  }
+}
+
+/* Mobile (< 640px) */
+@media (max-width: 639px) {
+  .nav-wrapper {
+    top: 10px;
+    padding: 0 12px;
+  }
+
+  .top-nav {
+    padding: 7px 10px 7px 12px;
+  }
+
+  .brand-link {
+    font-size: 14px;
+    gap: 8px;
+  }
+
+  .brand-avatar {
+    width: 28px;
+    height: 28px;
+    font-size: 10.5px;
+  }
+
+  .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .hero {
+    padding-top: 22px;
+    padding-bottom: 36px;
+  }
+
+  .hero-top-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+
+  .badge-chip {
+    font-size: 10px;
+    padding: 5px 11px;
+    line-height: 1.4;
+  }
+
+  .callout-note {
+    font-size: 18px;
+    transform: rotate(0deg);
+  }
+
+  .hero-title {
+    font-size: clamp(2.45rem, 12.2vw, 3.4rem);
+    line-height: 0.98;
+  }
+
+  .highlight-block {
+    padding: 2px 12px 6px;
+    border-width: 2px;
+    box-shadow: 4px 4px 0px var(--ink-primary);
+  }
+
+  .sticker-row {
+    gap: 8px;
+    margin-top: 20px;
+  }
+
+  .sticker {
+    font-size: 10px;
+    padding: 6px 11px;
+  }
+
+  .hero-summary {
+    margin-top: 20px;
+    font-size: 14.5px;
+  }
+
+  .hero-profile-photo {
+    width: min(100%, 240px);
+  }
+
+  .hero-profile-photo img {
+    height: 250px;
+  }
+
+  .hero-cta-group .btn {
+    flex: 1 1 auto;
+    padding: 10px 14px;
+    font-size: 12.5px;
+  }
+
+  .section {
+    padding: 40px 0;
+  }
+
+  .section-title {
+    font-size: clamp(1.85rem, 9vw, 2.5rem);
+  }
+
+  .ruler-labels {
+    font-size: 9.5px;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .exp-card,
+  .profile-box,
+  .about-narrative-card,
+  .skill-group,
+  .cert-card {
+    padding: 18px;
+  }
+
+  .cta-banner {
+    padding: 28px 20px;
+    margin-bottom: 36px;
+  }
+
+  .modal-card {
+    padding: 18px;
+    max-height: 92vh;
+  }
+
+  .cv-toolbar {
+    padding: 12px 16px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .cv-body {
+    padding: 18px;
+    font-size: 13px;
+  }
+
+  .modal-metrics-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .cv-bottom-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .cursor-pill {
+    display: none !important;
+  }
+}
+
+/* Accessibility: Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .marquee-track {
+    animation: none !important;
+  }
+}
